@@ -16,7 +16,7 @@ En esta practica aprenderemos como movernos dentro de la terminal de Linux así 
 
 ![image](https://user-images.githubusercontent.com/124944990/218622491-7adbf9d1-d599-4b56-8d6a-adb2ba814e3a.png)
 
-### Primero lo que debemos hacer es abrir la terminal.
+Primero lo que debemos hacer es abrir la terminal.
 
 ![image](https://user-images.githubusercontent.com/124944990/218622826-331293f6-9783-4158-af3c-10f51f7b5cb7.png)
 
